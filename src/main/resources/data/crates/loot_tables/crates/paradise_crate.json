@@ -1,0 +1,30 @@
+{
+  "common": [
+    "crates:lei_necklace",
+    "crates:snorkel_mask",
+    "crates:koa_sword_skin",
+    "crates:koa_pickaxe_skin",
+    "crates:koa_axe_skin",
+    "crates:koa_shovel_skin",
+    "crates:koa_hoe_skin",
+    "crates:thatch_umbrella",
+    "crates:surfboard_rack"
+  ],
+  "rare": [
+    "crates:tiki_mask",
+    "crates:beach_boombox",
+    "crates:tropical_headpiece",
+    "crates:tiki_bar",
+    "crates:large_tiki_totem",
+    "crates:fishing_shack"
+  ],
+  "epic": [
+    "crates:sea_shell",
+    "crates:tiki_gazebo",
+    "crates:sailboat"
+  ],
+  "legendary": [
+    "crates:fire_baton"
+  ],
+  "limited": []
+}

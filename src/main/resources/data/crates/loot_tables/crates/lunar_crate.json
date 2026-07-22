@@ -1,0 +1,27 @@
+{
+  "common": [
+    "crates:lunar_crown",
+    "crates:lunar_banners",
+    "crates:lotus_lantern",
+    "crates:lunar_lantern",
+    "crates:lunar_sword_skin",
+    "crates:lunar_pickaxe_skin",
+    "crates:lunar_axe_skin",
+    "crates:lunar_shovel_skin",
+    "crates:lunar_hoe_skin",
+    "crates:lunar_shrine",
+    "crates:lunar_banner",
+    "crates:floating_lantern"
+  ],
+  "rare": [
+    "crates:pellet_drum",
+    "crates:lunar_snack_cart"
+  ],
+  "epic": [
+    "crates:firework_backpack",
+    "crates:hongbao_sack",
+    "crates:lunar_lion_float"
+  ],
+  "legendary": [],
+  "limited": []
+}

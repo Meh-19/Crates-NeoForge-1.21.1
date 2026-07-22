@@ -1,0 +1,25 @@
+{
+  "common": [
+    "crates:edm_headset",
+    "crates:acoustic_guitar",
+    "crates:boombox",
+    "crates:stage_light",
+    "crates:keyboard_piano",
+    "crates:speaker"
+  ],
+  "rare": [
+    "crates:saxophone",
+    "crates:guitar",
+    "crates:drumset",
+    "crates:dj_booth"
+  ],
+  "epic": [
+    "crates:tuba",
+    "crates:grand_piano"
+  ],
+  "legendary": [
+    "crates:edm_aura",
+    "crates:concert_stage"
+  ],
+  "limited": []
+}

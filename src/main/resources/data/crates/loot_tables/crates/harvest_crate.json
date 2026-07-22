@@ -1,0 +1,28 @@
+{
+  "common": [
+    "crates:turkey_helmet",
+    "crates:turkey_tail",
+    "crates:corn_stalk_staff",
+    "crates:maple_leaf_crown",
+    "crates:pilgrim_hat",
+    "crates:pumpkin_beanie",
+    "crates:maple_sword_skin",
+    "crates:maple_pickaxe_skin",
+    "crates:maple_axe_skin",
+    "crates:maple_shovel_skin",
+    "crates:maple_hoe_skin",
+    "crates:autumn_scarecrow",
+    "crates:feast_table"
+  ],
+  "rare": [
+    "crates:maple_leaf_wings",
+    "crates:scarecrow_hat",
+    "crates:sunflower_umbrella",
+    "crates:hay_wagon"
+  ],
+  "epic": [
+    "crates:blunderbuss"
+  ],
+  "legendary": [],
+  "limited": []
+}

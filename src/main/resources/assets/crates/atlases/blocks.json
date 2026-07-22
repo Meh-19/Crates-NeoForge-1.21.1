@@ -1,0 +1,19 @@
+{
+  "sources": [
+    {
+      "type": "directory",
+      "source": "custom_gear",
+      "prefix": "custom_gear/"
+    },
+    {
+      "type": "directory",
+      "source": "furniture",
+      "prefix": "furniture/"
+    },
+    {
+      "type": "directory",
+      "source": "cosmetics",
+      "prefix": "cosmetics/"
+    }
+  ]
+}

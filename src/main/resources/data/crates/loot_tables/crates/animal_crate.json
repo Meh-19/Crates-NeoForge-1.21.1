@@ -1,0 +1,23 @@
+{
+  "common": [
+    "crates:capybara_plushie",
+    "crates:cat_plushie",
+    "crates:dog_plushie",
+    "crates:froggy_chair",
+    "crates:giraffe_plushie",
+    "crates:cat_clock"
+  ],
+  "rare": [
+    "crates:moose_antlers",
+    "crates:gorilla_mask",
+    "crates:mascot_dog_helmet",
+    "crates:monkey_plushie"
+  ],
+  "epic": [
+    "crates:monkey_backswag",
+    "crates:giraffe_helmet",
+    "crates:elephant_inflatable"
+  ],
+  "legendary": [],
+  "limited": []
+}

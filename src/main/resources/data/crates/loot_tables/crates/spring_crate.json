@@ -1,0 +1,30 @@
+{
+  "common": [
+    "crates:flower_basket",
+    "crates:bonnet",
+    "crates:butterfly_antennae",
+    "crates:ladybug_wings",
+    "crates:floral_sword_skin",
+    "crates:floral_pickaxe_skin",
+    "crates:floral_axe_skin",
+    "crates:floral_shovel_skin",
+    "crates:floral_hoe_skin",
+    "crates:flower_shield_skin",
+    "crates:flower_arch",
+    "crates:spring_swing",
+    "crates:flower_pinwheel",
+    "crates:giant_flower"
+  ],
+  "rare": [
+    "crates:butterfly_wings",
+    "crates:flower_wagon",
+    "crates:butterfly_house"
+  ],
+  "epic": [
+    "crates:bloom_aura",
+    "crates:blooming_umbrella",
+    "crates:spring_carriage"
+  ],
+  "legendary": [],
+  "limited": []
+}

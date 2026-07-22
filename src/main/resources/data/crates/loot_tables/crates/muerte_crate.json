@@ -1,0 +1,29 @@
+{
+  "common": [
+    "crates:catrina_crown",
+    "crates:sugar_skull_mask",
+    "crates:marigold_sword_skin",
+    "crates:marigold_pickaxe_skin",
+    "crates:marigold_axe_skin",
+    "crates:marigold_shovel_skin",
+    "crates:marigold_hoe_skin",
+    "crates:potted_marigolds",
+    "crates:pan_de_muerto",
+    "crates:ribbon_wicker_sphere",
+    "crates:marigold_fairylights",
+    "crates:marigold_arrangement"
+  ],
+  "rare": [
+    "crates:candle_sombrero",
+    "crates:catrin_cloak",
+    "crates:marigold_arch",
+    "crates:sugar_skeleton"
+  ],
+  "epic": [
+    "crates:catrin_guitar",
+    "crates:marigold_altar",
+    "crates:alebrije_statue"
+  ],
+  "legendary": [],
+  "limited": []
+}

@@ -1,0 +1,27 @@
+{
+  "common": [
+    "crates:flashlight",
+    "crates:cabin_lamp",
+    "crates:potted_forest_fern",
+    "crates:cabin_chair",
+    "crates:deer_mount",
+    "crates:cabin_table",
+    "crates:young_cyprus",
+    "crates:bonfire"
+  ],
+  "rare": [
+    "crates:log_bundle",
+    "crates:cabin_bed",
+    "crates:wooden_canoe",
+    "crates:large_hammock",
+    "crates:cabin_fireplace"
+  ],
+  "epic": [
+    "crates:chainsaw",
+    "crates:campervan"
+  ],
+  "legendary": [
+    "crates:cuckoo_clock"
+  ],
+  "limited": []
+}

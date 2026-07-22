@@ -1,0 +1,26 @@
+{
+  "common": [
+    "crates:office_supplies",
+    "crates:fluorescent_light",
+    "crates:laptop",
+    "crates:office_chair",
+    "crates:desk_lamp",
+    "crates:office_blinds",
+    "crates:office_desk",
+    "crates:filing_cabinet"
+  ],
+  "rare": [
+    "crates:office_ceiling_fan",
+    "crates:monitor",
+    "crates:printing_machine",
+    "crates:billboard"
+  ],
+  "epic": [
+    "crates:money_sack",
+    "crates:cubicle"
+  ],
+  "legendary": [
+    "crates:revolving_door"
+  ],
+  "limited": []
+}

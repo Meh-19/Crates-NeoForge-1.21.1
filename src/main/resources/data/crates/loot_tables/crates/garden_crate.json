@@ -1,0 +1,25 @@
+{
+  "common": [
+    "crates:garden_bench",
+    "crates:garden_chair",
+    "crates:garden_table",
+    "crates:garden_tools",
+    "crates:potted_delphiniums",
+    "crates:yard_gnome",
+    "crates:garden_lamppost",
+    "crates:hydrangea_bush",
+    "crates:push_mower"
+  ],
+  "rare": [
+    "crates:tall_hedge",
+    "crates:young_tree",
+    "crates:ivy_trellis",
+    "crates:greenhouse"
+  ],
+  "epic": [
+    "crates:ivy_pergola",
+    "crates:garden_fountain"
+  ],
+  "legendary": [],
+  "limited": []
+}

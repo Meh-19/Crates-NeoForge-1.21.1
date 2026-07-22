@@ -1,0 +1,28 @@
+{
+  "common": [
+    "crates:atlantean_sword_skin",
+    "crates:atlantean_pickaxe_skin",
+    "crates:atlantean_axe_skin",
+    "crates:atlantean_shovel_skin",
+    "crates:atlantean_hoe_skin",
+    "crates:deep_coral_table",
+    "crates:atlantean_chair",
+    "crates:atlantean_table",
+    "crates:atlantean_lantern",
+    "crates:atlantean_spout"
+  ],
+  "rare": [
+    "crates:poseidons_crown",
+    "crates:poseidons_robe",
+    "crates:atlantean_pillar",
+    "crates:atlantean_throne"
+  ],
+  "epic": [
+    "crates:poseidon_statue",
+    "crates:atlantean_shrine"
+  ],
+  "legendary": [
+    "crates:poseidons_trident"
+  ],
+  "limited": []
+}

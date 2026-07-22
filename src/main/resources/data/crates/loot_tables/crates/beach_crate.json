@@ -1,0 +1,32 @@
+{
+  "common": [
+    "crates:ice_cream_cone",
+    "crates:froggy_hat",
+    "crates:fruit_crown",
+    "crates:shell_sword_skin",
+    "crates:shell_pickaxe_skin",
+    "crates:shell_axe_skin",
+    "crates:shell_shovel_skin",
+    "crates:shell_hoe_skin",
+    "crates:tiki_shield_skin",
+    "crates:squirt_bow_skin",
+    "crates:beach_umbrella",
+    "crates:sandbox",
+    "crates:potted_palm_tree",
+    "crates:volleyball_net",
+    "crates:ice_cream_signage",
+    "crates:slushy_signage"
+  ],
+  "rare": [
+    "crates:surfboard",
+    "crates:flamingo_floaty",
+    "crates:tiki_statue",
+    "crates:moai_statue"
+  ],
+  "epic": [
+    "crates:beach_pack",
+    "crates:food_truck"
+  ],
+  "legendary": [],
+  "limited": []
+}

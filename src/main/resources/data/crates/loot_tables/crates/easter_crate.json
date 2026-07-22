@@ -1,0 +1,27 @@
+{
+  "common": [
+    "crates:hatched_egg",
+    "crates:carrot_cane",
+    "crates:hatched_egg_hat",
+    "crates:ivy_sword_skin",
+    "crates:ivy_pickaxe_skin",
+    "crates:ivy_axe_skin",
+    "crates:ivy_shovel_skin",
+    "crates:ivy_hoe_skin",
+    "crates:hoppers_portrait",
+    "crates:egg_nest",
+    "crates:spring_balloons",
+    "crates:mother_goose"
+  ],
+  "rare": [
+    "crates:bunny_beanie",
+    "crates:egg_basket",
+    "crates:bunny_headband",
+    "crates:froggy_bean_bag"
+  ],
+  "epic": [
+    "crates:bunny_inflatable"
+  ],
+  "legendary": [],
+  "limited": []
+}

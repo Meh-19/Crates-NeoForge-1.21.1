@@ -1,0 +1,30 @@
+{
+  "common": [
+    "crates:life_ring",
+    "crates:shark_tail",
+    "crates:anchor",
+    "crates:jellyfish_hat",
+    "crates:fish_hand",
+    "crates:pirate_sword_skin",
+    "crates:pirate_pickaxe_skin",
+    "crates:pirate_axe_skin",
+    "crates:pirate_shovel_skin",
+    "crates:pirate_hoe_skin",
+    "crates:harpoon_bow_skin",
+    "crates:inky",
+    "crates:giant_oyster",
+    "crates:buoy"
+  ],
+  "rare": [
+    "crates:diver_helmet",
+    "crates:shark_hat",
+    "crates:crab_claw",
+    "crates:fishing_boat",
+    "crates:large_jellyfish"
+  ],
+  "epic": [
+    "crates:fishing_dock"
+  ],
+  "legendary": [],
+  "limited": []
+}

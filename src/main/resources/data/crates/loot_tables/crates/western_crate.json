@@ -1,0 +1,25 @@
+{
+  "common": [
+    "crates:western_hat",
+    "crates:flat_cactus",
+    "crates:rustic_crate",
+    "crates:saloon_chair",
+    "crates:saloon_lantern",
+    "crates:saloon_table",
+    "crates:saloon_sign",
+    "crates:oil_lamppost",
+    "crates:saloon_bench"
+  ],
+  "rare": [
+    "crates:cactus_helmet",
+    "crates:covered_wagon",
+    "crates:water_tower"
+  ],
+  "epic": [
+    "crates:cactus_suit",
+    "crates:rustic_windmill",
+    "crates:rustic_waterwheel"
+  ],
+  "legendary": [],
+  "limited": []
+}

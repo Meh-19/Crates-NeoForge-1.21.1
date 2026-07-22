@@ -1,0 +1,29 @@
+{
+  "common": [
+    "crates:christmas_lights_arm",
+    "crates:candy_cane_staff",
+    "crates:reindeer_antlers",
+    "crates:santa_hat",
+    "crates:elf_hat",
+    "crates:festive_candle",
+    "crates:festive_sword_skin",
+    "crates:festive_pickaxe_skin",
+    "crates:festive_axe_skin",
+    "crates:festive_shovel_skin",
+    "crates:festive_hoe_skin",
+    "crates:gingerbread_shield_skin",
+    "crates:festive_cutout",
+    "crates:giant_candy_cane"
+  ],
+  "rare": [
+    "crates:christmas_tree_hat",
+    "crates:festive_bells",
+    "crates:santa_sleigh",
+    "crates:festive_lamppost"
+  ],
+  "epic": [
+    "crates:christmas_tree"
+  ],
+  "legendary": [],
+  "limited": []
+}

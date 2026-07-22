@@ -1,0 +1,26 @@
+{
+  "common": [
+    "crates:jester_hat",
+    "crates:knight_shield_skin",
+    "crates:medieval_chair",
+    "crates:medieval_table",
+    "crates:royal_banner",
+    "crates:royal_curtain",
+    "crates:medieval_candelabra"
+  ],
+  "rare": [
+    "crates:knight_armor",
+    "crates:knight_helmet",
+    "crates:lute",
+    "crates:armor_display",
+    "crates:dungeon_cage",
+    "crates:medieval_cart"
+  ],
+  "epic": [
+    "crates:dragon_wings",
+    "crates:royal_crown",
+    "crates:royal_throne"
+  ],
+  "legendary": [],
+  "limited": []
+}

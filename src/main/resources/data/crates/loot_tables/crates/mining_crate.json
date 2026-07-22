@@ -1,0 +1,27 @@
+{
+  "common": [
+    "crates:miner_cap",
+    "crates:detonator",
+    "crates:metal_minecart",
+    "crates:caged_light",
+    "crates:ore_pile",
+    "crates:crystal_deposit",
+    "crates:mining_tools",
+    "crates:scaffolding_beam",
+    "crates:scaffolding_archway"
+  ],
+  "rare": [
+    "crates:ore_backpack",
+    "crates:geyser",
+    "crates:large_brazier"
+  ],
+  "epic": [
+    "crates:drill",
+    "crates:giant_forge",
+    "crates:drill_excavator"
+  ],
+  "legendary": [
+    "crates:crystal_spikes"
+  ],
+  "limited": []
+}

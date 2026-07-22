@@ -1,0 +1,28 @@
+{
+  "common": [
+    "crates:winter_scarf",
+    "crates:ski_hat",
+    "crates:mittens",
+    "crates:glacial_sword_skin",
+    "crates:glacial_pickaxe_skin",
+    "crates:glacial_axe_skin",
+    "crates:glacial_shovel_skin",
+    "crates:glacial_hoe_skin",
+    "crates:frost_table"
+  ],
+  "rare": [
+    "crates:snow_globe",
+    "crates:snowman_helmet",
+    "crates:snowman_suit",
+    "crates:snow_shovel",
+    "crates:large_pine_tree"
+  ],
+  "epic": [
+    "crates:skiis",
+    "crates:aurora"
+  ],
+  "legendary": [
+    "crates:large_igloo"
+  ],
+  "limited": []
+}

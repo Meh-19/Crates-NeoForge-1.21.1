@@ -1,0 +1,26 @@
+{
+  "common": [
+    "crates:leaf_wings",
+    "crates:leaf_crown",
+    "crates:gnome_hat",
+    "crates:lucky_sword_skin",
+    "crates:lucky_pickaxe_skin",
+    "crates:lucky_axe_skin",
+    "crates:lucky_shovel_skin",
+    "crates:lucky_hoe_skin",
+    "crates:clover_balloons",
+    "crates:giant_clover",
+    "crates:pot_of_coins"
+  ],
+  "rare": [
+    "crates:shamrock_umbrella",
+    "crates:shamrock_hat",
+    "crates:giant_rainbow"
+  ],
+  "epic": [
+    "crates:rainbow_aura",
+    "crates:fairy_tree"
+  ],
+  "legendary": [],
+  "limited": []
+}

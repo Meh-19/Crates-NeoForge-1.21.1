@@ -1,0 +1,25 @@
+{
+  "common": [
+    "crates:dragon_float_cloak",
+    "crates:dragon_float_helmet",
+    "crates:jade_sword_skin",
+    "crates:jade_pickaxe_skin",
+    "crates:jade_axe_skin",
+    "crates:jade_shovel_skin",
+    "crates:jade_hoe_skin",
+    "crates:koi_pond",
+    "crates:zodiac_tapestry",
+    "crates:carp_streamers"
+  ],
+  "rare": [
+    "crates:panda_backpack",
+    "crates:lunar_horse_statue",
+    "crates:lucky_cat_inflatable"
+  ],
+  "epic": [
+    "crates:lucky_cat",
+    "crates:koi_spirits"
+  ],
+  "legendary": [],
+  "limited": []
+}

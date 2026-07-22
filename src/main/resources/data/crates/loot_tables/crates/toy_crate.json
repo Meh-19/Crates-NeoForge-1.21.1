@@ -1,0 +1,30 @@
+{
+  "common": [
+    "crates:gift_sack",
+    "crates:shako_hat",
+    "crates:toy_sword_skin",
+    "crates:toy_pickaxe_skin",
+    "crates:toy_axe_skin",
+    "crates:toy_shovel_skin",
+    "crates:toy_hoe_skin",
+    "crates:train_engine",
+    "crates:train_cart",
+    "crates:nutcracker",
+    "crates:train_set",
+    "crates:festive_balloons"
+  ],
+  "rare": [
+    "crates:reindeer_rocker",
+    "crates:jingle_inflatable",
+    "crates:santa_chair"
+  ],
+  "epic": [
+    "crates:toy_winder",
+    "crates:magic_train",
+    "crates:gingerbread_house"
+  ],
+  "legendary": [
+    "crates:drum_kit"
+  ],
+  "limited": []
+}

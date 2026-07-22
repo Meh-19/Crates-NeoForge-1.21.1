@@ -1,0 +1,29 @@
+{
+  "common": [
+    "crates:bamboo_hat",
+    "crates:ornate_fan",
+    "crates:blossom_hair_piece",
+    "crates:ornate_parasol",
+    "crates:blossom_sword_skin",
+    "crates:blossom_pickaxe_skin",
+    "crates:blossom_axe_skin",
+    "crates:blossom_shovel_skin",
+    "crates:blossom_hoe_skin",
+    "crates:palace_lantern",
+    "crates:lantern_lamppost",
+    "crates:potted_cherry_blossom"
+  ],
+  "rare": [
+    "crates:veiled_hat",
+    "crates:cherry_blossom_pot",
+    "crates:lantern_lake",
+    "crates:stone_lion",
+    "crates:huangshan_pine"
+  ],
+  "epic": [
+    "crates:dao_blade",
+    "crates:lunar_archway"
+  ],
+  "legendary": [],
+  "limited": []
+}

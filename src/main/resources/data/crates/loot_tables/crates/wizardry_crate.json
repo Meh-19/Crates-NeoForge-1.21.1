@@ -1,0 +1,25 @@
+{
+  "common": [
+    "crates:magic_herbs",
+    "crates:potted_glowshroom",
+    "crates:magic_book_stack",
+    "crates:dream_catcher",
+    "crates:magic_tapestry",
+    "crates:magic_mirror",
+    "crates:magic_candles"
+  ],
+  "rare": [
+    "crates:wizard_hat",
+    "crates:wizard_staff",
+    "crates:witch_cauldron_cosmetic",
+    "crates:potion_station"
+  ],
+  "epic": [
+    "crates:wizard_robe",
+    "crates:runic_statue"
+  ],
+  "legendary": [
+    "crates:magic_cauldron"
+  ],
+  "limited": []
+}

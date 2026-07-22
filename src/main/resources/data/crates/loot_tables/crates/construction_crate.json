@@ -1,0 +1,26 @@
+{
+  "common": [
+    "crates:hard_hat",
+    "crates:construction_ladder",
+    "crates:construction_wheelbarrow",
+    "crates:construction_tools",
+    "crates:pallet_stack",
+    "crates:i_beam",
+    "crates:metal_scaffolding",
+    "crates:porta_potty"
+  ],
+  "rare": [
+    "crates:cement_mixer",
+    "crates:storage_unit",
+    "crates:forklift"
+  ],
+  "epic": [
+    "crates:treads",
+    "crates:excavator"
+  ],
+  "legendary": [
+    "crates:crane",
+    "crates:construction_crane"
+  ],
+  "limited": []
+}

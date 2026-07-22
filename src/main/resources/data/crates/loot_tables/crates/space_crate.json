@@ -1,0 +1,29 @@
+{
+  "common": [
+    "crates:energy_sword_skin",
+    "crates:energy_pickaxe_skin",
+    "crates:energy_axe_skin",
+    "crates:energy_shovel_skin",
+    "crates:energy_hoe_skin",
+    "crates:control_panel",
+    "crates:metal_crate",
+    "crates:tube_light",
+    "crates:telescope"
+  ],
+  "rare": [
+    "crates:astronaut_helmet",
+    "crates:astronaut_air_tank",
+    "crates:sussy_helmet",
+    "crates:solar_panel",
+    "crates:cryotank"
+  ],
+  "epic": [
+    "crates:rocketship",
+    "crates:space_buggy"
+  ],
+  "legendary": [
+    "crates:stellar_hat",
+    "crates:solar_system_model"
+  ],
+  "limited": []
+}

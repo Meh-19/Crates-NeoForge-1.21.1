@@ -1,0 +1,29 @@
+{
+  "common": [
+    "crates:bone_staff",
+    "crates:demon_horns",
+    "crates:wraith_hood",
+    "crates:gothic_lantern",
+    "crates:gothic_sword_skin",
+    "crates:gothic_pickaxe_skin",
+    "crates:gothic_axe_skin",
+    "crates:gothic_shovel_skin",
+    "crates:gothic_hoe_skin",
+    "crates:coffin",
+    "crates:gargoyle",
+    "crates:gothic_chandelier"
+  ],
+  "rare": [
+    "crates:demon_wings",
+    "crates:skeleton_hand_chair",
+    "crates:caged_skeleton",
+    "crates:graveyard_shrine",
+    "crates:organ"
+  ],
+  "epic": [
+    "crates:gothic_throne",
+    "crates:timmy"
+  ],
+  "legendary": [],
+  "limited": []
+}

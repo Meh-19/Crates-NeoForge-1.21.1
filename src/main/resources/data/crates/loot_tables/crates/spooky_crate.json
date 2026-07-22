@@ -1,0 +1,32 @@
+{
+  "common": [
+    "crates:frankenstein_hat",
+    "crates:candy_bucket",
+    "crates:jacko_helmet",
+    "crates:eyeball",
+    "crates:meat_cleaver",
+    "crates:spooky_sword_skin",
+    "crates:spooky_pickaxe_skin",
+    "crates:spooky_axe_skin",
+    "crates:spooky_shovel_skin",
+    "crates:spooky_hoe_skin",
+    "crates:pumpkin_shield_skin",
+    "crates:pumpkin_portrait",
+    "crates:halloween_balloons"
+  ],
+  "rare": [
+    "crates:magic_broom",
+    "crates:plague_doctor_mask",
+    "crates:monster_slayer_gear",
+    "crates:witch_cauldron",
+    "crates:charlotte",
+    "crates:summoning_circle"
+  ],
+  "epic": [
+    "crates:spider_legs",
+    "crates:medusa_hat",
+    "crates:fortune_teller_cart"
+  ],
+  "legendary": [],
+  "limited": []
+}

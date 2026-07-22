@@ -1,0 +1,29 @@
+{
+  "common": [
+    "crates:lovely_ribbon",
+    "crates:heart_headband",
+    "crates:flower_bouquet",
+    "crates:angelic_halo",
+    "crates:teddy_helmet",
+    "crates:rosegold_sword_skin",
+    "crates:rosegold_pickaxe_skin",
+    "crates:rosegold_axe_skin",
+    "crates:rosegold_shovel_skin",
+    "crates:rosegold_hoe_skin",
+    "crates:cherub_statue",
+    "crates:lovely_balloons"
+  ],
+  "rare": [
+    "crates:angelic_wings",
+    "crates:elegant_chandelier",
+    "crates:elegant_swing"
+  ],
+  "epic": [
+    "crates:teddy_bear",
+    "crates:elegant_gazebo"
+  ],
+  "legendary": [
+    "crates:cupids_bow"
+  ],
+  "limited": []
+}

@@ -1,0 +1,26 @@
+{
+  "common": [
+    "crates:spartan_helmet",
+    "crates:lightning_bolt",
+    "crates:blitz_aura",
+    "crates:blitz_sword_skin",
+    "crates:blitz_pickaxe_skin",
+    "crates:blitz_axe_skin",
+    "crates:blitz_shovel_skin",
+    "crates:blitz_hoe_skin",
+    "crates:sheepuff_plushie",
+    "crates:floating_clouds"
+  ],
+  "rare": [
+    "crates:spartan_robe",
+    "crates:cloud_wings",
+    "crates:lyre",
+    "crates:zeus_statue"
+  ],
+  "epic": [
+    "crates:solar_staff",
+    "crates:ethereal_armillary"
+  ],
+  "legendary": [],
+  "limited": []
+}

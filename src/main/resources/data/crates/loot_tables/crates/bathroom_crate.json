@@ -1,0 +1,27 @@
+{
+  "common": [
+    "crates:toiletries_rack",
+    "crates:bathroom_bin",
+    "crates:bathroom_lamp",
+    "crates:shower_head",
+    "crates:bathroom_towels",
+    "crates:toiletpaper",
+    "crates:bathroom_mirror",
+    "crates:bathroom_rug",
+    "crates:toilet"
+  ],
+  "rare": [
+    "crates:plunger",
+    "crates:bathroom_shelf",
+    "crates:washing_machine",
+    "crates:bathroom_sink"
+  ],
+  "epic": [
+    "crates:rubber_duckie_hat",
+    "crates:bathtub"
+  ],
+  "legendary": [
+    "crates:tub"
+  ],
+  "limited": []
+}

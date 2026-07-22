@@ -1,0 +1,27 @@
+{
+  "common": [
+    "crates:comically_large_fork",
+    "crates:comically_large_spoon",
+    "crates:condiment_caddy",
+    "crates:burger_tray",
+    "crates:cone_light",
+    "crates:restaurant_table",
+    "crates:hotdog_tray",
+    "crates:donut_box",
+    "crates:burger_signage",
+    "crates:hotdog_signage",
+    "crates:donut_signage"
+  ],
+  "rare": [
+    "crates:fry_pack",
+    "crates:burger_cap",
+    "crates:restaurant_booth",
+    "crates:menu_screen",
+    "crates:vending_machine"
+  ],
+  "epic": [
+    "crates:burger_mascot_inflatable"
+  ],
+  "legendary": [],
+  "limited": []
+}

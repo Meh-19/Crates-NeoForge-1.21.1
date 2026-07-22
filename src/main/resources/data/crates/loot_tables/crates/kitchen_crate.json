@@ -1,0 +1,27 @@
+{
+  "common": [
+    "crates:chef_hat",
+    "crates:kitchen_stool",
+    "crates:kitchen_cabinet",
+    "crates:cutting_board",
+    "crates:pan",
+    "crates:bowl_of_fruit",
+    "crates:utensils_rack",
+    "crates:oven_stove"
+  ],
+  "rare": [
+    "crates:apron",
+    "crates:microwave",
+    "crates:kitchen_sink",
+    "crates:kitchen_shelf"
+  ],
+  "epic": [
+    "crates:pancake_stack",
+    "crates:refridgerator",
+    "crates:kitchen_island"
+  ],
+  "legendary": [
+    "crates:soup_pot"
+  ],
+  "limited": []
+}

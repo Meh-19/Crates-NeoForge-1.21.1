@@ -1,0 +1,26 @@
+{
+  "common": [
+    "crates:party_hat",
+    "crates:circus_flag",
+    "crates:fair_lights",
+    "crates:cotton_candy_tray",
+    "crates:circus_podium",
+    "crates:photo_standee",
+    "crates:popcorn_bucket",
+    "crates:balloon_bundle"
+  ],
+  "rare": [
+    "crates:food_stall",
+    "crates:bumper_car",
+    "crates:high_striker",
+    "crates:tube_man"
+  ],
+  "epic": [
+    "crates:spot_light",
+    "crates:circus_tent"
+  ],
+  "legendary": [
+    "crates:carousel"
+  ],
+  "limited": []
+}
